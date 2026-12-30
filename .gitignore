@@ -1,0 +1,73 @@
+
+# ==============================
+# Environment Variables & Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# API Keys / Credentials
+*secret*
+*credentials*
+*private-key*
+*.pem
+*.key
+
+# ==============================
+# Dependencies
+# ==============================
+node_modules/
+.pnp/
+.pnp.js
+
+# ==============================
+# Build Files
+# ==============================
+dist/
+build/
+.next/
+out/
+coverage/
+
+# ==============================
+# Uploaded Documents & Files
+# ==============================
+uploads/
+public/uploads/
+storage/
+*.pdf
+*.docx
+*.doc
+*.txt
+
+# ==============================
+# Logs
+# ==============================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==============================
+# OS Files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Editor Files
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# Temporary Files
+# ==============================
+tmp/
+temp/
+.cache/
+*.tmp
+*.bak
